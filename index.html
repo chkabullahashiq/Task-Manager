@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskFlow Pro</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="bg1"></div>
+    <div class="bg2"></div>
+
+    <div class="layout">
+
+        <!-- ================= Sidebar ================= -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+
+                <i class="fa-solid fa-layer-group"></i>
+
+                <h2>TaskFlow</h2>
+
+            </div>
+
+            <ul class="menu">
+
+                <li class="active">
+                    <i class="fa-solid fa-house"></i>
+                    Dashboard
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-list-check"></i>
+                    My Tasks
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-calendar-days"></i>
+                    Calendar
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-chart-pie"></i>
+                    Analytics
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-gear"></i>
+                    Settings
+                </li>
+
+            </ul>
+
+        </aside>
+
+        <!-- ================= Main ================= -->
+
+        <main class="main">
+
+            <!-- Header -->
+
+            <header class="topbar">
+
+                <div>
+
+                    <h1>Welcome Back 👋</h1>
+
+                    <p id="todayDate"></p>
+
+                </div>
+
+                <div class="top-right">
+
+                    <button id="themeBtn">
+
+                        <i class="fa-solid fa-moon"></i>
+
+                    </button>
+
+                    <div class="profile">
+
+                        <i class="fa-solid fa-user"></i>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+            <!-- Statistics -->
+
+            <section class="stats">
+
+                <div class="stat-card">
+
+                    <i class="fa-solid fa-list"></i>
+
+                    <h2 id="totalTasks">0</h2>
+
+                    <p>Total Tasks</p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    <h2 id="completedTasks">0</h2>
+
+                    <p>Completed</p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <i class="fa-solid fa-hourglass-half"></i>
+
+                    <h2 id="pendingTasks">0</h2>
+
+                    <p>Pending</p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <i class="fa-solid fa-chart-line"></i>
+
+                    <h2 id="progressText">0%</h2>
+
+                    <p>Progress</p>
+
+                </div>
+
+            </section>
+
+            <!-- Progress -->
+
+            <section class="progress-box">
+
+                <div class="progress-head">
+
+                    <h3>Project Progress</h3>
+
+                    <span id="progressPercent">0%</span>
+
+                </div>
+
+                <div class="progress-bar">
+
+                    <div id="progressFill"></div>
+
+                </div>
+
+            </section>
+
+            <!-- Search -->
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search Task...">
+
+            </div>
+
+            <!-- Add Task -->
+
+            <div class="task-form">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Task Name">
+
+                <input
+                    type="date"
+                    id="dueDate">
+
+                <select id="priority">
+
+                    <option value="High">🔥 High</option>
+
+                    <option value="Medium">🟠 Medium</option>
+
+                    <option value="Low">🟢 Low</option>
+
+                </select>
+
+                <button id="addTask">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    Add
+
+                </button>
+
+            </div>
+
+            <!-- Filter -->
+
+            <div class="filters">
+
+                <button class="filter active" data-filter="all">All</button>
+
+                <button class="filter" data-filter="completed">Completed</button>
+
+                <button class="filter" data-filter="pending">Pending</button>
+
+            </div>
+
+            <!-- Task List -->
+
+            <div id="taskList" class="task-list"></div>
+
+        </main>
+
+    </div>
+
+    <!-- Toast -->
+
+    <div id="toast"></div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
